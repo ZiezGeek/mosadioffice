@@ -118,3 +118,5 @@ footer{border-top:0;padding-top:72px}footer .legal{border-color:rgba(255,255,255
 .wa{border-radius:12px;background:#1fb856;color:#fff}
 @media(max-width:900px){.hero{min-height:0}.hero .wrap{grid-template-columns:1fr;padding-top:64px;padding-bottom:110px}.facts .wrap{grid-template-columns:1fr 1fr;padding:22px;gap:20px}.facts .wrap>div{border:0!important;padding:0}.why div{border-right:0}section.s{padding:68px 0}}
 @media(max-width:600px){.wa{padding:10px 16px;font-size:.92rem}.eyebrow{letter-spacing:.1em}}
+
+:root{--bg1:url(../images/office4.jpg);--bg2:url(../images/scaf1.jpg)}
